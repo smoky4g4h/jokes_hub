@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public API Playground</title>
+    <meta name="description" content="Explore live data from 4 public APIs including dogs, jokes, users, and JSONPlaceholder.">
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Public API Playground</h1>
+        <p>Explore live data from 4 public APIs</p>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode" title="Toggle Dark/Light Mode">🌙</button>
+    </header>
+    
+    <main class="grid-container">
+        <!-- Card 1: Dog Finder -->
+        <article class="card" id="card-dog">
+            <h2>Dog Finder</h2>
+            <div class="result-area" id="dog-result">
+                <!-- Result will go here -->
+                <p class="placeholder-text">Ready to fetch a cute dog!</p>
+            </div>
+            <div class="error-message" id="dog-error"></div>
+            <div class="card-actions">
+                <button id="btn-dog" class="btn btn-primary">Get Dog 🐶</button>
+            </div>
+        </article>
+
+        <!-- Card 2: Joke Generator -->
+        <article class="card" id="card-joke">
+            <h2>Joke Generator</h2>
+            <div class="result-area" id="joke-result">
+                <!-- Result will go here -->
+                <p class="placeholder-text">Ready for a good laugh!</p>
+            </div>
+            <div class="error-message" id="joke-error"></div>
+            <div class="card-actions">
+                <button id="btn-joke" class="btn btn-primary">Get Joke 😂</button>
+            </div>
+        </article>
+
+        <!-- Card 3: Random User Profile -->
+        <article class="card" id="card-user">
+            <h2>Random User Profile</h2>
+            <div class="result-area" id="user-result">
+                <!-- Result will go here -->
+                <p class="placeholder-text">Ready to generate a fake persona!</p>
+            </div>
+            <div class="error-message" id="user-error"></div>
+            <div class="card-actions">
+                <button id="btn-user" class="btn btn-primary">Get User 👤</button>
+            </div>
+        </article>
+
+        <!-- Card 4: Data Grab Bag 🎒 -->
+        <article class="card" id="card-json">
+            <h2>Data Grab Bag 🎒</h2>
+            <div class="controls">
+                <select id="json-select" class="dropdown" aria-label="Select Content Type">
+                    <option value="posts">Posts</option>
+                    <option value="comments">Comments</option>
+                    <option value="albums">Albums</option>
+                    <option value="photos">Photos</option>
+                </select>
+            </div>
+            <div class="result-area" id="json-result">
+                <!-- Result will go here -->
+                <p class="placeholder-text">Select an endpoint and fetch data!</p>
+            </div>
+            <div class="error-message" id="json-error"></div>
+            <div class="card-actions">
+                <button id="btn-json" class="btn btn-primary">Fetch Data 📦</button>
+            </div>
+        </article>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
